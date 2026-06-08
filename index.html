@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>From Small to Bold</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: white;
+      font-family: Arial, Helvetica, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .purple-strip {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 110px;
+      height: 100vh;
+      background: linear-gradient(to bottom, #3b003b, #8a1f83, #d13aac);
+      box-shadow: inset 12px 0 20px rgba(0, 0, 0, 0.35);
+    }
+
+    main {
+      min-height: 100vh;
+      padding: 80px 150px 60px 60px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 35px 0;
+      font-size: clamp(2.4rem, 5vw, 4.5rem);
+      letter-spacing: 4px;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: #f0c39c;
+      text-shadow:
+        1px 1px 0 #ffffff,
+        2px 2px 0 #c98b5c,
+        4px 4px 8px rgba(0, 0, 0, 0.12);
+    }
+
+    .heart-poem {
+      display: inline-block;
+      color: #1b120c;
+      font-weight: 900;
+      font-size: clamp(1.05rem, 2.2vw, 1.85rem);
+      line-height: 1.05;
+      letter-spacing: -0.5px;
+      text-align: center;
+      max-width: 900px;
+    }
+
+    .lobes {
+      display: flex;
+      justify-content: center;
+      gap: 90px;
+      margin-bottom: -3px;
+    }
+
+    .line {
+      display: block;
+      white-space: nowrap;
+      margin: 0 auto;
+    }
+
+    .wide { font-size: 1.05em; }
+    .widest { font-size: 1.08em; }
+    .medium { font-size: 0.98em; }
+    .small { font-size: 0.9em; }
+    .tiny { font-size: 0.82em; }
+
+    a {
+      color: #6f005f;
+      text-decoration: underline;
+      text-decoration-thickness: 3px;
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      color: #c936a0;
+    }
+
+    .caption {
+      margin-top: 35px;
+      font-size: 1rem;
+      color: #6f005f;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 800px) {
+      .purple-strip {
+        width: 35px;
+      }
+
+      main {
+        padding: 55px 55px 40px 25px;
+      }
+
+      .heart-poem {
+        font-size: 1rem;
+      }
+
+      .lobes {
+        gap: 35px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="purple-strip"></div>
+
+  <main>
+    <h1>From Small To Bold</h1>
+
+    <section class="heart-poem" aria-label="Concrete poem manifesto">
+      <div class="lobes">
+        <span>shy Bronx girl folded</span>
+        <span>quiet under train</span>
+      </div>
+
+      <span class="line wide">sparks and tower shadows. Texas sun opened my shoulders.</span>
+      <span class="line widest">I learned <a href="https://cometmail-my.sharepoint.com/:p:/g/personal/deo220000_utdallas_edu/IQAWJta_yP50Qq8uT9vAWZIBAcqRPyV5jceB0qrC2XOQb50?e=I1ADZx" target="_blank" rel="noopener noreferrer">design</a> is a doorway: color speaking when my mouth shakes,</span>
+      <span class="line wide">buttons holding courage, pages becoming proof.</span>
+      <span class="line medium">I enter every screen softly,</span>
+      <span class="line small">then bloom loud,</span>
+      <span class="line tiny">bright, fearless,</span>
+      <span class="line tiny">and finally seen.</span>
+    </section>
+
+    <p class="caption">A concrete poem manifesto about becoming visible through design.</p>
+  </main>
+</body>
+</html>
